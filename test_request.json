@@ -1,0 +1,6 @@
+{
+  "mail_id": "test_001",
+  "sender": "client@example.com",
+  "subject": "Test Email",
+  "original_content": "Hello, this is a test email for translation. How are you today?"
+}
